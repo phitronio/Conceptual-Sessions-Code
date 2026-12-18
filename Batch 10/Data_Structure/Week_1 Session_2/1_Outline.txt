@@ -1,0 +1,12 @@
+vector build-in functions: https://docs.google.com/document/d/1nxpbS-5RKFSwcJ6mHv3P2Vru9HTqXOeB/edit
+    - resize()
+    - insert()
+    - erase()
+    - replace()
+    - find()
+
+- problem solving with vector
+- Time Complexity analysis for Sorting function and finding Duplicate using sorting and frequency array
+- Checking if an array is descending or ascedning 
+
+- Singly Linked List Recap
