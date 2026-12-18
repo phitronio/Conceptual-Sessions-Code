@@ -1,0 +1,22 @@
+// ===== resize =====
+v.resize(n);                  // আকার n করে, বাড়লে 0 দিয়ে ভরে
+v.resize(n, value);           // আকার n করে, নতুন জায়গা value দিয়ে ভরে
+
+// ===== insert =====
+v.insert(v.begin() + i, value);      // i-তম position-এর আগে value বসায়
+v.insert(v.begin() + i, count, value); // একই value count বার বসায়
+v.insert(v.end(), other.begin(), other.end()); // other vector-এর অংশ শেষে যোগ করে
+
+// ===== erase =====
+v.erase(v.begin() + i);              // i-তম element মোছে
+v.erase(v.begin() + a, v.begin() + b); // a থেকে b-1 পর্যন্ত মোছে (b বাদ)
+v.erase(v.end() - 1);                // শেষের element মোছে
+
+// ===== replace (#include <algorithm>) =====
+replace(v.begin(), v.end(), oldValue, newValue);   // সব oldValue বদলে newValue বসায়
+
+
+// ===== find (#include <algorithm>) =====
+auto it = find(v.begin(), v.end(), value);         // value খোঁজে, না পেলে v.end()
+
+int index = it - v.begin();                        // পাওয়া গেলে index বের করা
