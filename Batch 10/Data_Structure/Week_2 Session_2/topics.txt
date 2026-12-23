@@ -1,0 +1,11 @@
+1. Find duplicate in singlylinked list (array discussion (frequency array, nested loop, sorting then checking))
+
+2. Delete duplicate in singlylinked list (sorted order, original order)
+
+3. Module 6 - practice problem 1 (variation - two singly linked list same or not)
+
+4. Module 6 - practice problem 4 (query problem (important))
+
+
+
+Extra practice - Home work (using linked list): https://codeforces.com/group/MWSDmqGsZm/contest/219774/problem/B
